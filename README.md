@@ -1,9 +1,9 @@
 # 🚗 Car3DB — Complete Automotive Database (1908–2026)
 
-[![License: Commercial](https://img.shields.io/badge/License-Commercial-blue.svg)](https://car3db.gumroad.com/l/enwrs)
-[![Database Records](https://img.shields.io/badge/Records-4.5M%2B-green.svg)](https://car3db.gumroad.com/l/enwrs)
-[![Years Coverage](https://img.shields.io/badge/Years-1908--2026-orange.svg)](https://car3db.gumroad.com/l/enwrs)
-[![Format](https://img.shields.io/badge/Format-MySQL%20%7C%20CSV-red.svg)](https://car3db.gumroad.com/l/enwrs)
+[![License: Commercial](https://img.shields.io/badge/License-Commercial-blue.svg)](https://kitwright.gumroad.com/l/enwrs)
+[![Database Records](https://img.shields.io/badge/Records-4.5M%2B-green.svg)](https://kitwright.gumroad.com/l/enwrs)
+[![Years Coverage](https://img.shields.io/badge/Years-1908--2026-orange.svg)](https://kitwright.gumroad.com/l/enwrs)
+[![Format](https://img.shields.io/badge/Format-MySQL%20%7C%20CSV-red.svg)](https://kitwright.gumroad.com/l/enwrs)
 [![Version](https://img.shields.io/badge/Schema-v2-purple.svg)](SCHEMA.md)
 
 > **The most comprehensive automotive database — 118 years of automotive history, refreshed to November 2026.**
@@ -291,7 +291,7 @@ Use in commercial projects without restrictions
 
 ## 🛒 Purchase Full Database
 
-**👉 [Get the Complete Database ($49)](https://car3db.gumroad.com/l/enwrs)**
+**👉 [Get the Complete Database ($49)](https://kitwright.gumroad.com/l/enwrs)**
 
 *This repository only contains sample data.*
 
@@ -325,7 +325,7 @@ See [`docs/QUERY_EXAMPLES.md`](docs/QUERY_EXAMPLES.md) — v1 queries plus v2 EA
 ## ❓ FAQ
 
 ### Is this free?
-This repository contains **sample data only**. The complete database is available for purchase at [$49](https://car3db.gumroad.com/l/enwrs).
+This repository contains **sample data only**. The complete database is available for purchase at [$49](https://kitwright.gumroad.com/l/enwrs).
 
 ### What's the difference between `specs` and `specification_values`?
 `specs` is the v1-compatible JSON blob (54 fixed keys). `specification_values` is the v2 EAV table with
@@ -355,8 +355,8 @@ See [LICENSE](LICENSE) for details.
 
 ## 🔗 Links
 
-- 🛒 **[Purchase Full Database](https://car3db.gumroad.com/l/enwrs)**
-- 🌐 **[Official Website](https://car3db.gumroad.com)**
+- 🛒 **[Purchase Full Database](https://kitwright.gumroad.com/l/enwrs)**
+- 🌐 **[Official Website](https://kitwright.gumroad.com)**
 
 ---
 
