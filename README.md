@@ -105,7 +105,7 @@ car3db/
 ├── specs                  (98,239)             ← v1 compatible
 │   ├── trim_id
 │   ├── specs_json         (54 snake_case keys)
-│   ├── specs_raw_json     (car2db labels)
+│   ├── specs_raw_json     (labels)
 │   ├── specs_grouped_json (category → items)   ← v2
 │   └── key_specs_json     (headline specs)     ← v2
 │
