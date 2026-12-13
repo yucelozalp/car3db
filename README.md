@@ -8,8 +8,6 @@
 
 > **The most comprehensive automotive database — 118 years of automotive history, refreshed to November 2026.**
 
-This repository contains **sample data** and documentation for Car3DB. The current release is **v2**,
-generated from car2db.com on **01 November 2026** (previous release: 01 October 2025).
 
 ---
 
@@ -19,7 +17,7 @@ generated from car2db.com on **01 November 2026** (previous release: 01 October 
 |---|---|---|
 | **Data date** | 01 Oct 2025 | **01 Nov 2026** |
 | **Specification storage** | 54 fixed columns in `specs.specs_json` | **EAV: `specifications` + `specification_values`** |
-| **Specification fields** | 54 (fixed, new fields silently dropped) | **82 and open-ended** — every field car2db exposes, including EV battery/charging, CO₂, safety ratings, trailer load |
+| **Specification fields** | 54 (fixed, new fields silently dropped) | **82 and open-ended** — including EV battery/charging, CO₂, safety ratings, trailer load |
 | **Spec values** | 98,239 rows | **4,256,122 rows** |
 | **Units** | glued into the value (`"4578 mm"`) | **split into `value` + `unit`** (numeric queries need no string surgery) |
 | **Spec groups** | none | `Bodywork`, `Engine`, `Gearbox and handling`, `Operating characteristics`, `Suspension and brakes`, `Electric`, `Safety` |
